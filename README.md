@@ -5,20 +5,24 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Resources-2-2563eb" alt="등록 자료 2개" />
-  <img src="https://img.shields.io/badge/Categories-2-7c3aed" alt="카테고리 2개" />
+  <img src="https://img.shields.io/badge/Resources-16-2563eb" alt="등록 자료 16개" />
+  <img src="https://img.shields.io/badge/Categories-6-7c3aed" alt="카테고리 6개" />
   <img src="https://img.shields.io/badge/Language-한국어-16a34a" alt="한국어" />
 </p>
 
 <p align="center">
   바이브 코딩부터 아이디어 검증까지, 필요할 때 꺼내 쓸 수 있는 자료를 사용 목적별로 정리합니다.<br />
-  마지막 정보 확인: <strong>2026-11-06</strong>
+  마지막 업데이트: <strong>2026-11-11</strong>
 </p>
 
 ## 목차
 
 - [⚖️ 아이디어 검증과 의사결정](#아이디어-검증과-의사결정)
 - [🛠️ 개발 워크플로](#개발-워크플로)
+- [🎨 AI 디자인 스킬](#ai-디자인-스킬)
+- [🖥️ 디자인 작업공간](#디자인-작업공간)
+- [✨ 웹 인터랙션](#웹-인터랙션)
+- [🎬 모션그래픽](#모션그래픽)
 
 <a id="아이디어-검증과-의사결정"></a>
 
@@ -86,6 +90,58 @@ npx skills add alexyc9381/court-skill
 
 [⬆ 목차로 돌아가기](#목차)
 
+<a id="ai-디자인-스킬"></a>
+
+### 🎨 AI 디자인 스킬
+
+| 프로젝트 | 설명 | 유형 | 사용 환경 | 가이드 |
+| --- | --- | --- | --- | --- |
+| [Frontend Design](https://github.com/anthropics/skills/tree/main/skills/frontend-design) | 타이포그래피·색상·레이아웃의 방향을 구체화해 개성 있는 프론트엔드 UI를 만드는 Anthropic 스킬 | 디자인 스킬 | Claude | [스킬 지침](https://github.com/anthropics/skills/blob/main/skills/frontend-design/SKILL.md) |
+| [UI UX Pro Max](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | 프로젝트에 맞는 디자인 시스템, 색상 팔레트, 글꼴 조합과 기술 스택별 UI/UX 가이드 제공 | 디자인 스킬 | AI 코딩 에이전트 | [한국어 안내](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/blob/main/README.ko.md) |
+| [Taste Skill](https://github.com/Leonxlnx/taste-skill) | 디자인 방향, 이미지, 레이아웃과 브라우저 검증을 활용해 웹페이지의 시각적 완성도 개선 | 디자인 스킬 | AI 코딩 에이전트 · Node.js | [설치·사용법](https://github.com/Leonxlnx/taste-skill#install) |
+| [Hallmark](https://github.com/Nutlope/hallmark) | 테마와 디자인 검토 기준을 바탕으로 웹페이지를 제작·리디자인하고 브라우저에서 품질 점검 | 디자인 스킬 | Claude Code, Cursor 등 | [공식 사이트](https://www.usehallmark.com/) |
+| [Impeccable](https://github.com/pbakaus/impeccable) | 디자인 비평, 접근성·반응형 점검, 시각적 다듬기 등을 위한 코딩 에이전트 명령 모음 | 디자인 스킬 / 명령 모음 | Claude Code, Cursor 등 | [공식 사이트](https://impeccable.style) · [문서](https://impeccable.style/docs) |
+
+[⬆ 목차로 돌아가기](#목차)
+
+<a id="디자인-작업공간"></a>
+
+### 🖥️ 디자인 작업공간
+
+| 프로젝트 | 설명 | 유형 | 사용 환경 | 가이드 |
+| --- | --- | --- | --- | --- |
+| [Google Stitch](https://stitch.withgoogle.com) | 아이디어를 입력해 웹·모바일 앱의 UI 디자인을 생성하는 Google 디자인 작업공간 | AI 디자인 서비스 | 브라우저 | [서비스 바로가기](https://stitch.withgoogle.com) |
+| [OpenDesign](https://github.com/nexu-io/open-design) | 팀과 AI 에이전트가 웹사이트·앱·프로토타입·모션 등 다양한 결과물을 함께 만드는 디자인 작업공간 | 디자인 앱 / 협업 작업공간 | 로컬 앱 · 클라우드 | [공식 사이트](https://open-design.ai) · [사용 안내](https://github.com/nexu-io/open-design#readme) |
+
+[⬆ 목차로 돌아가기](#목차)
+
+<a id="웹-인터랙션"></a>
+
+### ✨ 웹 인터랙션
+
+| 프로젝트 | 설명 | 유형 | 사용 환경 | 가이드 |
+| --- | --- | --- | --- | --- |
+| [Emil Kowalski Skills](https://github.com/emilkowalski/skills) | UI 애니메이션의 이징·타이밍·제스처·성능을 설계하고 검토하는 디자인 엔지니어링 스킬 모음 | 인터랙션 스킬 모음 | AI 코딩 에이전트 | [설치·스킬 목록](https://github.com/emilkowalski/skills#readme) |
+| [React Bits](https://reactbits.dev) | 애니메이션과 인터랙션을 갖춘 React 컴포넌트·배경 효과를 데모와 함께 제공 | UI 컴포넌트 라이브러리 | React · JavaScript / TypeScript | [GitHub](https://github.com/DavidHDev/react-bits) · [설치](https://reactbits.dev/get-started/installation) |
+| [Keyframe Gallery](https://keyframe.gallery) | 제품 UI의 애니메이션과 모션 디자인 사례를 모아둔 레퍼런스 갤러리 | 모션 레퍼런스 | 브라우저 | [갤러리 바로가기](https://keyframe.gallery) |
+
+[⬆ 목차로 돌아가기](#목차)
+
+<a id="모션그래픽"></a>
+
+### 🎬 모션그래픽
+
+| 프로젝트 | 설명 | 유형 | 사용 환경 | 가이드 |
+| --- | --- | --- | --- | --- |
+| [Remotion](https://www.remotion.dev) | React와 웹 기술로 영상·모션그래픽을 코드로 만들고 렌더링하는 프레임워크 | 영상 제작 프레임워크 | React · Node.js | [GitHub](https://github.com/remotion-dev/remotion) · [문서](https://www.remotion.dev/docs/) |
+| [HyperFrames](https://github.com/heygen-com/hyperframes) | HTML·CSS·미디어·애니메이션을 MP4 영상으로 렌더링하며 코딩 에이전트용 스킬 제공 | 영상 제작 프레임워크 / 스킬 | HTML / CSS · Node.js | [공식 문서](https://hyperframes.heygen.com/introduction) |
+| [Claude Motion](https://claude.com/resources/articles/dashboards-and-motion) | 프롬프트로 텍스트·차트·도형 등의 설명용 애니메이션을 만들고 편집·MP4 내보내기 지원 | Claude 기능 / 공식 소개 글 | Claude · Team / Enterprise 베타¹ | [공식 소개](https://claude.com/resources/articles/dashboards-and-motion) |
+| [Awesome Opus 5.5 Videos](https://github.com/yihui-dev/awesome-opus5-5-videos) | Claude Opus 5.5로 코딩한 모션그래픽·설명 영상·3D 장면 등의 사례와 공유된 프롬프트 모음 | 영상 사례 / 프롬프트 모음 | 브라우저 · AI 코딩 에이전트 | [사례·프롬프트](https://github.com/yihui-dev/awesome-opus5-5-videos#readme) |
+
+¹ Claude Motion의 제공 플랜과 베타 상태는 2026-11-11에 확인한 공식 소개 글 기준입니다.
+
+[⬆ 목차로 돌아가기](#목차)
+
 ---
 
-자료는 주된 사용 목적에 따라 분류합니다. 설명은 각 원본 README를 기준으로 정리했으며, 설치·실행은 검증하지 않았습니다.
+자료는 주된 사용 목적에 따라 분류합니다. 설명은 원본 README와 공식 웹페이지를 기준으로 정리했으며, 설치·실행은 검증하지 않았습니다.
