@@ -5,14 +5,14 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Resources-16-2563eb" alt="등록 자료 16개" />
+  <img src="https://img.shields.io/badge/Resources-17-2563eb" alt="등록 자료 17개" />
   <img src="https://img.shields.io/badge/Categories-6-7c3aed" alt="카테고리 6개" />
   <img src="https://img.shields.io/badge/Language-한국어-16a34a" alt="한국어" />
 </p>
 
 <p align="center">
   바이브 코딩부터 아이디어 검증까지, 필요할 때 꺼내 쓸 수 있는 자료를 사용 목적별로 정리합니다.<br />
-  마지막 업데이트: <strong>2026-11-11</strong>
+  마지막 업데이트: <strong>2026-11-23</strong>
 </p>
 
 ## 목차
@@ -99,6 +99,7 @@ npx skills add alexyc9381/court-skill
 | [Frontend Design](https://github.com/anthropics/skills/tree/main/skills/frontend-design) | 타이포그래피·색상·레이아웃의 방향을 구체화해 개성 있는 프론트엔드 UI를 만드는 Anthropic 스킬 | 디자인 스킬 | Claude | [스킬 지침](https://github.com/anthropics/skills/blob/main/skills/frontend-design/SKILL.md) |
 | [UI UX Pro Max](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | 프로젝트에 맞는 디자인 시스템, 색상 팔레트, 글꼴 조합과 기술 스택별 UI/UX 가이드 제공 | 디자인 스킬 | AI 코딩 에이전트 | [한국어 안내](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/blob/main/README.ko.md) |
 | [Taste Skill](https://github.com/Leonxlnx/taste-skill) | 디자인 방향, 이미지, 레이아웃과 브라우저 검증을 활용해 웹페이지의 시각적 완성도 개선 | 디자인 스킬 | AI 코딩 에이전트 · Node.js | [설치·사용법](https://github.com/Leonxlnx/taste-skill#install) |
+| [Awesome DESIGN.md](https://github.com/VoltAgent/awesome-design-md) | 실제 웹사이트의 디자인 시스템을 분석한 DESIGN.md 파일 모음으로, 프로젝트에 넣으면 AI 에이전트가 같은 디자인 언어의 UI를 생성 | DESIGN.md 모음 | AI 코딩 에이전트 · Google Stitch | [DESIGN.md 소개](https://github.com/VoltAgent/awesome-design-md#what-is-designmd) |
 | [Hallmark](https://github.com/Nutlope/hallmark) | 테마와 디자인 검토 기준을 바탕으로 웹페이지를 제작·리디자인하고 브라우저에서 품질 점검 | 디자인 스킬 | Claude Code, Cursor 등 | [공식 사이트](https://www.usehallmark.com/) |
 | [Impeccable](https://github.com/pbakaus/impeccable) | 디자인 비평, 접근성·반응형 점검, 시각적 다듬기 등을 위한 코딩 에이전트 명령 모음 | 디자인 스킬 / 명령 모음 | Claude Code, Cursor 등 | [공식 사이트](https://impeccable.style) · [문서](https://impeccable.style/docs) |
 
