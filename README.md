@@ -5,14 +5,14 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Resources-30-2563eb" alt="등록 자료 30개" />
-  <img src="https://img.shields.io/badge/Categories-9-7c3aed" alt="카테고리 9개" />
+  <img src="https://img.shields.io/badge/Resources-60-2563eb" alt="등록 자료 60개" />
+  <img src="https://img.shields.io/badge/Categories-13-7c3aed" alt="카테고리 13개" />
   <img src="https://img.shields.io/badge/Language-한국어-16a34a" alt="한국어" />
 </p>
 
 <p align="center">
   바이브 코딩부터 아이디어 검증까지, 필요할 때 꺼내 쓸 수 있는 자료를 사용 목적별로 정리합니다.<br />
-  마지막 업데이트: <strong>2026-11-23</strong>
+  마지막 업데이트: <strong>2026-12-03</strong>
 </p>
 
 ## 목차
@@ -20,10 +20,14 @@
 - [📦 스킬 찾기와 설치](#스킬-찾기와-설치)
 - [⚖️ 아이디어 검증과 의사결정](#아이디어-검증과-의사결정)
 - [🛠️ 개발 워크플로](#개발-워크플로)
+- [🌐 브라우저 자동화와 QA](#브라우저-자동화와-qa)
+- [☁️ 공식 플랫폼·AI 스택 스킬](#공식-플랫폼-ai-스택-스킬)
+- [📈 마케팅과 제품 기획](#마케팅과-제품-기획)
 - [🎨 AI 디자인 스킬](#ai-디자인-스킬)
 - [📝 리서치와 글쓰기](#리서치와-글쓰기)
 - [📊 다이어그램과 발표 자료](#다이어그램과-발표-자료)
 - [🖥️ 디자인 작업공간](#디자인-작업공간)
+- [🖼️ UI 디자인 레퍼런스](#ui-디자인-레퍼런스)
 - [✨ 웹 인터랙션](#웹-인터랙션)
 - [🎬 모션그래픽](#모션그래픽)
 
@@ -81,7 +85,12 @@ npx skills add alexyc9381/court-skill
 | [Matt Pocock Skills](https://github.com/mattpocock/skills) | TDD·디버깅·코드 리뷰·도메인 모델링 등 작고 조합하기 쉬운 실무 엔지니어링 스킬 모음 | 스킬 모음 / 플러그인 | Claude Code, Codex 등 | [설치](https://github.com/mattpocock/skills#installation-30-second-setup) · [공식 사이트](https://aihero.dev/skills) |
 | [gstack](https://github.com/garrytan/gstack) | CEO·엔지니어링 매니저·디자이너·QA 등 역할별 명령으로 기획 검토, 코드 리뷰, 브라우저 QA, PR 배포를 진행 | 스킬 모음 / 명령 모음 | Claude Code 등 · Bun | [설치](https://github.com/garrytan/gstack#install--about-30-seconds) · [빠른 시작](https://github.com/garrytan/gstack#quick-start) |
 | [Agent Skills (Addy Osmani)](https://github.com/addyosmani/agent-skills) | 스펙·계획·구현·테스트·리뷰·배포 단계별 명령과 품질 기준을 담은 엔지니어링 스킬 모음 | 스킬 모음 | AI 코딩 에이전트 | [빠른 시작](https://github.com/addyosmani/agent-skills#quick-start) · [공식 사이트](https://skills.addy.ie) |
+| [ECC (Everything Claude Code)](https://github.com/affaan-m/ECC) | 스킬·인스팅트·메모리·보안·리서치 중심 개발을 통합한 에이전트 하네스 성능 최적화 시스템 | 스킬 모음 / 하네스 시스템 | Claude Code, Codex, Cursor 등 | [설치](https://github.com/affaan-m/ECC#install-ecc) · [공식 사이트](https://ecc.tools) |
+| [Karpathy Skills](https://github.com/multica-ai/andrej-karpathy-skills) | Andrej Karpathy의 LLM 코딩 주의사항을 '생각 후 코딩·단순함·국소 수정·목표 검증' 4원칙으로 담은 행동 지침 | 코딩 원칙 스킬 | Claude Code, Cursor 등 | [설치](https://github.com/multica-ai/andrej-karpathy-skills#install) · [4가지 원칙](https://github.com/multica-ai/andrej-karpathy-skills#the-four-principles-in-detail) |
+| [Graphify](https://github.com/Graphify-Labs/graphify) | 코드베이스·문서·SQL 스키마·설정·PDF를 로컬 AST 파싱 기반의 질의 가능한 지식 그래프로 변환 | 코드 분석 스킬 | Claude Code, Cursor, Codex, Gemini CLI | [설치](https://github.com/Graphify-Labs/graphify#install) · [기능 소개](https://github.com/Graphify-Labs/graphify#what-it-does) |
+| [tstack](https://github.com/t3dotgg/tstack) | 다중 모델 코드 리뷰(`council`), PR 작성, CI 모니터링(`babysit-pr`), 자동 병합(`full-send`) 등 PR 중심 워크플로 스킬 모음 | PR 자동화 스킬 모음 | Claude Code, Codex · GitHub CLI | [설치](https://github.com/t3dotgg/tstack#install) · [스킬 목록](https://github.com/t3dotgg/tstack#skills) |
 | [Security Audit Skill](https://github.com/cloudflare/security-audit-skill) | 정찰·취약점 탐색·독립 검증·보고서 작성의 6단계로 코드베이스 보안 감사를 진행하는 Cloudflare 스킬 | 보안 스킬 | AI 코딩 에이전트 | [설치](https://github.com/cloudflare/security-audit-skill#installation) · [사용법](https://github.com/cloudflare/security-audit-skill#usage) |
+| [Trail of Bits Skills](https://github.com/trailofbits/skills) | 보안 연구·취약점 탐지·스마트 컨트랙트 및 코드 감사 워크플로를 담은 Trail of Bits 보안 스킬 마켓플레이스 | 보안 스킬 모음 | Claude Code, Codex 등 | [설치](https://github.com/trailofbits/skills#installation) · [플러그인 목록](https://github.com/trailofbits/skills#available-plugins) |
 
 <details>
 <summary>Superpowers 활용 예시 및 대표 스킬</summary>
@@ -109,6 +118,43 @@ npx skills add alexyc9381/court-skill
 
 [⬆ 목차로 돌아가기](#목차)
 
+<a id="브라우저-자동화와-qa"></a>
+
+### 🌐 브라우저 자동화와 QA
+
+| 프로젝트 | 설명 | 유형 | 사용 환경 | 가이드 |
+| --- | --- | --- | --- | --- |
+| [agent-browser](https://github.com/vercel-labs/agent-browser) | AI 에이전트가 토큰 효율적으로 웹페이지를 탐색·조작하고 테스트할 수 있게 만든 Vercel Labs의 브라우저 자동화 CLI·스킬 | 브라우저 자동화 CLI / 스킬 | AI 코딩 에이전트 | [설치](https://github.com/vercel-labs/agent-browser#install) · [공식 사이트](https://agent-browser.dev) |
+| [playwright-cli](https://github.com/microsoft/playwright-cli) | Playwright 액션 실행, 코드 생성, 셀렉터 검사, 스크린샷 캡처를 에이전트 친화적 CLI와 스킬로 제공하는 Microsoft 공식 도구 | 브라우저 자동화 CLI / 스킬 | AI 코딩 에이전트 · Node.js | [스킬 설치](https://github.com/microsoft/playwright-cli#installing-skills) · [Playwright](https://playwright.dev) |
+| [Browser Use](https://github.com/browser-use/browser-use) | 사람처럼 웹을 탐색·조작하는 오픈소스 브라우저 에이전트 인프라로, CLI·Python 라이브러리와 에이전트 스킬 제공 | 브라우저 에이전트 / 스킬 | AI 코딩 에이전트 · Python | [빠른 시작](https://github.com/browser-use/browser-use#quickstart) · [공식 사이트](https://browser-use.com) |
+
+[⬆ 목차로 돌아가기](#목차)
+
+<a id="공식-플랫폼-ai-스택-스킬"></a>
+
+### ☁️ 공식 플랫폼·AI 스택 스킬
+
+| 프로젝트 | 설명 | 유형 | 사용 환경 | 가이드 |
+| --- | --- | --- | --- | --- |
+| [Vercel Agent Skills](https://github.com/vercel-labs/agent-skills) | React·Next.js 베스트 프랙티스, 웹 디자인 가이드, 성능 최적화, Vercel 배포 등 Vercel 공식 에이전트 스킬 모음 | 공식 스킬 모음 | AI 코딩 에이전트 | [스킬 목록](https://github.com/vercel-labs/agent-skills#available-skills) · [skills.sh](https://skills.sh/vercel-labs/agent-skills) |
+| [Supabase Agent Skills](https://github.com/supabase/agent-skills) | Postgres·RLS·인증·Edge Functions 등 Supabase 개발 시 최신 베스트 프랙티스를 따르게 돕는 공식 스킬 모음 | 공식 스킬 모음 | AI 코딩 에이전트 | [설치](https://github.com/supabase/agent-skills#installation) · [공식 문서](https://supabase.com/docs/guides/getting-started/ai-skills) |
+| [Cloudflare Skills](https://github.com/cloudflare/skills) | Workers·Pages 등 Cloudflare 개발 플랫폼에서 앱을 구축·설정하도록 안내하는 공식 에이전트 스킬 모음 | 공식 스킬 모음 | Claude Code, Codex, Cursor, VS Code 등 | [설치](https://github.com/cloudflare/skills#installing) · [스킬 목록](https://github.com/cloudflare/skills#skills) |
+| [Hugging Face Skills](https://github.com/huggingface/skills) | 데이터셋 관리, Hub CLI 작업, LLM 파인튜닝 등 Hugging Face 생태계 작업을 에이전트에 연결하는 공식 스킬 모음 | 공식 AI/ML 스킬 모음 | Claude Code, Codex, Gemini CLI, Cursor | [설치](https://github.com/huggingface/skills#installation) · [스킬 목록](https://github.com/huggingface/skills#skills) |
+| [NVIDIA Skills](https://github.com/NVIDIA/skills) | 피지컬 AI·로보틱스·시뮬레이션·CUDA·RAG 등 NVIDIA 소프트웨어 스택 워크플로를 실행하는 공식 스킬·플러그인 모음 | 공식 AI/인프라 스킬 모음 | Claude Code, Codex 등 | [빠른 시작](https://github.com/NVIDIA/skills#quickstart) · [공식 문서](https://docs.nvidia.com/skills) |
+
+[⬆ 목차로 돌아가기](#목차)
+
+<a id="마케팅과-제품-기획"></a>
+
+### 📈 마케팅과 제품 기획
+
+| 프로젝트 | 설명 | 유형 | 사용 환경 | 가이드 |
+| --- | --- | --- | --- | --- |
+| [Marketing Skills](https://github.com/coreyhaines31/marketingskills) | 전환율 최적화(CRO)·카피라이팅·SEO·애널리틱스·그로스 엔지니어링 등 실무 마케팅 작업을 돕는 스킬 모음 | 마케팅 스킬 모음 | Claude Code 등 AI 에이전트 | [설치](https://github.com/coreyhaines31/marketingskills#installation) · [공식 사이트](https://marketing-skills.com) |
+| [PM Skills Marketplace](https://github.com/phuryn/pm-skills) | 디스커버리·전략·실행·런칭·그로스까지 제품 의사결정을 돕는 100개 이상의 PM 스킬·명령·플러그인 모음 | 제품 기획 스킬 모음 | Claude Cowork, Claude Code 등 | [설치](https://github.com/phuryn/pm-skills#installation) · [소개 글](https://www.productcompass.pm/p/pm-skills-2-red-team-ship) |
+
+[⬆ 목차로 돌아가기](#목차)
+
 <a id="ai-디자인-스킬"></a>
 
 ### 🎨 AI 디자인 스킬
@@ -133,6 +179,9 @@ npx skills add alexyc9381/court-skill
 | --- | --- | --- | --- | --- |
 | [last30days](https://github.com/mvanhorn/last30days-skill) | Reddit·X·YouTube·Hacker News 등에서 최근 30일간의 반응을 조사해 근거와 함께 요약 | 리서치 스킬 | Claude Code, Codex 등 | [설치](https://github.com/mvanhorn/last30days-skill#install) |
 | [Humanizer](https://github.com/blader/humanizer) | 위키백과의 'AI 글쓰기 징후' 26가지 패턴을 기준으로 AI가 쓴 티가 나는 문장을 자연스럽게 다듬기 | 글쓰기 스킬 | Claude Code, Codex, Claude.ai 등 | [설치](https://github.com/blader/humanizer#installation) · [사용법](https://github.com/blader/humanizer#usage) |
+| [Obsidian Skills](https://github.com/obsidianmd/obsidian-skills) | Markdown·Bases·JSON Canvas 등 Obsidian 볼트와 개방형 지식 포맷을 에이전트가 다루도록 돕는 공식 스킬 모음 | 지식 관리 스킬 모음 | Claude, Cursor, ChatGPT, Antigravity 등 | [설치](https://github.com/obsidianmd/obsidian-skills#installation) |
+| [Scientific Agent Skills](https://github.com/K-Dense-AI/scientific-agent-skills) | 생물학·화학·의학·신약 개발 등 과학 연구용 검증 스킬 170여 개와 100개 이상의 과학 데이터베이스 연동을 제공 | 과학 리서치 스킬 모음 | Claude Code, Cursor, Codex, Antigravity 등 | [README](https://github.com/K-Dense-AI/scientific-agent-skills#readme) · [논문(arXiv)](https://arxiv.org/abs/2609.00065) |
+| [baoyu-skills](https://github.com/JimLiu/baoyu-skills) | 기사 표지·삽화·인포그래픽 생성, Markdown 포맷팅, 콘텐츠 발행 등 일상 콘텐츠 제작 효율을 높이는 20여 개 스킬 모음 | 콘텐츠·생산성 스킬 모음 | Claude Code, Codex 등 · Node.js | [설치](https://github.com/JimLiu/baoyu-skills#installation) |
 
 [⬆ 목차로 돌아가기](#목차)
 
@@ -155,6 +204,27 @@ npx skills add alexyc9381/court-skill
 | --- | --- | --- | --- | --- |
 | [Google Stitch](https://stitch.withgoogle.com) | 아이디어를 입력해 웹·모바일 앱의 UI 디자인을 생성하는 Google 디자인 작업공간 | AI 디자인 서비스 | 브라우저 | [서비스 바로가기](https://stitch.withgoogle.com) |
 | [OpenDesign](https://github.com/nexu-io/open-design) | 팀과 AI 에이전트가 웹사이트·앱·프로토타입·모션 등 다양한 결과물을 함께 만드는 디자인 작업공간 | 디자인 앱 / 협업 작업공간 | 로컬 앱 · 클라우드 | [공식 사이트](https://open-design.ai) · [사용 안내](https://github.com/nexu-io/open-design#readme) |
+
+[⬆ 목차로 돌아가기](#목차)
+
+<a id="ui-디자인-레퍼런스"></a>
+
+### 🖼️ UI 디자인 레퍼런스
+
+| 프로젝트 | 설명 | 유형 | 사용 환경 | 가이드 |
+| --- | --- | --- | --- | --- |
+| [Mobbin](https://mobbin.com) | 모바일(iOS·Android)과 웹 앱의 실제 화면·유저 플로우·UI 패턴을 검색할 수 있는 글로벌 대표 레퍼런스 | 앱·웹 UI 레퍼런스 | 브라우저 | [사이트 바로가기](https://mobbin.com) |
+| [Refero](https://refero.design) | 실제 서비스 중인 웹·iOS 제품의 화면과 UI 컴포넌트·패턴을 태그별로 탐색하는 레퍼런스 | 앱·웹 UI 레퍼런스 | 브라우저 | [사이트 바로가기](https://refero.design) |
+| [Page Flows](https://pageflows.com) | 인기 앱·웹의 온보딩·결제·구독·설정 등 전체 유저 플로우를 녹화 영상과 스크린샷으로 제공 | 유저 플로우 레퍼런스 | 브라우저 | [사이트 바로가기](https://pageflows.com) |
+| [Recent (구 Godly)](https://recent.design) | 타이포그래피·모션·레이아웃이 돋보이는 최신 감각의 웹사이트 디자인 큐레이션 | 웹 디자인 레퍼런스 | 브라우저 | [사이트 바로가기](https://recent.design) |
+| [Awwwards](https://www.awwwards.com) | 전 세계 우수 웹사이트의 디자인·인터랙션·크리에이티브 트렌드를 심사·선정하는 글로벌 어워드 갤러리 | 웹 디자인 어워드 | 브라우저 | [사이트 바로가기](https://www.awwwards.com) |
+| [Minimal Gallery](https://minimal.gallery) | 미니멀하고 깔끔한 레이아웃 중심의 웹사이트 디자인을 엄선해 모아둔 갤러리 | 미니멀 웹 레퍼런스 | 브라우저 | [사이트 바로가기](https://minimal.gallery) |
+| [SaaS Landing Page](https://saaslandingpage.com) | SaaS 제품의 랜딩 페이지·가격표·기능 소개 등 섹션별 전환 중심 디자인 레퍼런스 | SaaS 랜딩 레퍼런스 | 브라우저 | [사이트 바로가기](https://saaslandingpage.com) |
+| [Dark Mode Design](https://www.darkmodedesign.com) | 다크 모드 기반 웹사이트 디자인과 컬러 대비·분위기 사례를 모아둔 큐레이션 갤러리 | 다크 모드 레퍼런스 | 브라우저 | [사이트 바로가기](https://www.darkmodedesign.com) |
+| [The Component Gallery](https://component.gallery) | 주요 공개 디자인 시스템의 UI 컴포넌트(버튼·모달·탭 등) 구현 사례를 한곳에서 비교·탐색 | 디자인 시스템 레퍼런스 | 브라우저 | [사이트 바로가기](https://component.gallery) |
+| [유아이볼 (UI Bowl)](https://uibowl.io) | 국내 앱·웹 서비스의 실제 화면을 업종·UI 패턴·컴포넌트·컬러별로 필터링해 볼 수 있는 한국어 레퍼런스 | 국내 앱·웹 레퍼런스 | 브라우저 | [사이트 바로가기](https://uibowl.io) |
+| [WWIT (What Was IT)](https://wwit.design) | 국내 모바일 앱 서비스의 주요 화면과 유저 플로우를 카테고리·패턴별로 정리한 한국어 아카이브 | 국내 앱 UI 레퍼런스 | 브라우저 | [사이트 바로가기](https://wwit.design) |
+| [GDWEB (지디웹)](https://www.gdweb.co.kr) | 국내 기업·브랜드·캠페인 웹사이트 디자인 우수작을 업종별로 모아보는 국내 대표 웹 디자인 갤러리 | 국내 웹 디자인 갤러리 | 브라우저 | [사이트 바로가기](https://www.gdweb.co.kr) |
 
 [⬆ 목차로 돌아가기](#목차)
 
