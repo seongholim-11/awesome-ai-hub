@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Resources-99-2563eb" alt="등록 자료 99개" />
+  <img src="https://img.shields.io/badge/Resources-100-2563eb" alt="등록 자료 100개" />
   <img src="https://img.shields.io/badge/Categories-14-7c3aed" alt="카테고리 14개" />
   <img src="https://img.shields.io/badge/Language-한국어-16a34a" alt="한국어" />
 </p>
@@ -295,6 +295,7 @@ npx skills add alexyc9381/court-skill
 | --- | --- | --- | --- | --- |
 | [Remotion](https://www.remotion.dev) | React와 웹 기술로 영상·모션그래픽을 코드로 만들고 렌더링하는 프레임워크 | 영상 제작 프레임워크 | React · Node.js | [GitHub](https://github.com/remotion-dev/remotion) · [문서](https://www.remotion.dev/docs/) |
 | [HyperFrames](https://github.com/heygen-com/hyperframes) | HTML·CSS·미디어·애니메이션을 MP4 영상으로 렌더링하며 코딩 에이전트용 스킬 제공 | 영상 제작 프레임워크 / 스킬 | HTML / CSS · Node.js | [공식 문서](https://hyperframes.heygen.com/introduction) |
+| [givemotion](https://github.com/givemotion/givemotion) | AI 에이전트가 HTML·CSS로 모션그래픽·설명 영상·차트·쇼츠를 만들고 스스로 프레임을 점검해 MP4로 렌더링하는 무료 오픈소스(MIT) 영상 엔진·스킬 | 영상 제작 엔진 / 스킬 | Claude Code, Codex, Cursor 등 · HTML / CSS | [빠른 시작](https://github.com/givemotion/givemotion#try-it-in-1-minute) · [공식 사이트](https://givemotion.org) |
 | [Claude Motion](https://claude.com/resources/articles/dashboards-and-motion) | 프롬프트로 텍스트·차트·도형 등의 설명용 애니메이션을 만들고 편집·MP4 내보내기 지원 | Claude 기능 / 공식 소개 글 | Claude · Team / Enterprise 베타¹ | [공식 소개](https://claude.com/resources/articles/dashboards-and-motion) |
 | [Awesome Opus 5.5 Videos](https://github.com/yihui-dev/awesome-opus5-5-videos) | Claude Opus 5.5로 코딩한 모션그래픽·설명 영상·3D 장면 등의 사례와 공유된 프롬프트 모음 | 영상 사례 / 프롬프트 모음 | 브라우저 · AI 코딩 에이전트 | [사례·프롬프트](https://github.com/yihui-dev/awesome-opus5-5-videos#readme) |
 | [OpenMontage](https://github.com/OpenMontageInc/OpenMontage) | 12가지 제작 파이프라인과 700개 이상의 스킬·제작 지식 파일로 AI 코딩 에이전트를 영상 제작 스튜디오로 만드는 오픈소스 시스템 | 영상 제작 시스템 / 스킬 | AI 코딩 에이전트 · Python · FFmpeg | [빠른 시작](https://github.com/OpenMontageInc/OpenMontage#quick-start) · [공식 사이트](https://www.openmontage.video/) |
