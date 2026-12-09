@@ -5,14 +5,14 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Resources-98-2563eb" alt="등록 자료 98개" />
+  <img src="https://img.shields.io/badge/Resources-99-2563eb" alt="등록 자료 99개" />
   <img src="https://img.shields.io/badge/Categories-14-7c3aed" alt="카테고리 14개" />
   <img src="https://img.shields.io/badge/Language-한국어-16a34a" alt="한국어" />
 </p>
 
 <p align="center">
   바이브 코딩부터 아이디어 검증까지, 필요할 때 꺼내 쓸 수 있는 자료를 사용 목적별로 정리합니다.<br />
-  마지막 업데이트: <strong>2026-12-07</strong>
+  마지막 업데이트: <strong>2026-12-09</strong>
 </p>
 
 ## 목차
@@ -94,6 +94,7 @@ npx skills add alexyc9381/court-skill
 | [Trail of Bits Skills](https://github.com/trailofbits/skills) | 보안 연구·취약점 탐지·스마트 컨트랙트 및 코드 감사 워크플로를 담은 Trail of Bits 보안 스킬 마켓플레이스 | 보안 스킬 모음 | Claude Code, Codex 등 | [설치](https://github.com/trailofbits/skills#installation) · [플러그인 목록](https://github.com/trailofbits/skills#available-plugins) |
 | [Orca](https://github.com/stablyai/orca) | 기존 Claude Code·Codex 등의 구독을 활용해 데스크톱·모바일·원격 환경에서 여러 AI 코딩 봇을 일괄 실행·관리 | 에이전트 실행 앱 | 데스크톱 · 모바일 · 원격 | [GitHub](https://github.com/stablyai/orca#readme) · [공식 사이트](https://orca.dev) |
 | [Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter) | 85개 스킬·16개 명령·24종 취약점 클래스를 묶어 웹·API·SaaS 대상 버그 헌팅과 외부 레드팀 점검을 지원하는 도구 모음 | 보안 스킬 모음 | Claude Code | [GitHub](https://github.com/elementalsouls/Claude-BugHunter#readme) · [문서](https://elementalsouls.github.io/Claude-BugHunter/) |
+| [Vibe Security](https://github.com/raroque/vibe-security-skill) | 시크릿 하드코딩·RLS 누락·클라이언트 가격 신뢰 등 바이브 코딩 앱에서 자주 발생하는 보안 취약점을 기술 스택별로 점검하는 스킬 | 보안 스킬 | Claude Code, Codex 등 | [설치](https://github.com/raroque/vibe-security-skill#installing-vibe-security) · [점검 항목](https://github.com/raroque/vibe-security-skill#what-it-checks) |
 
 <details>
 <summary>Superpowers 활용 예시 및 대표 스킬</summary>
